@@ -1,0 +1,57 @@
+ body{
+        background-color: blueviolet;
+        text-align: center;
+    }
+.container{
+    height: 70vh;
+       display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+     display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-items: center; 
+     gap: 1.5vmin; 
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    font-size: 8vmin;
+    background-color: chartreuse;
+}
+#Reset,#newbutton{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: brown;
+}#msg{
+    color:white;
+    font-size: 8vmin;
+}
+.msg-container{
+    height: 40vmin;
+
+}
+.hide{
+    display: none;
+}
+
+.mode{
+    margin:20px;
+}
+
+.mode button{
+    padding:10px 20px;
+    margin:10px;
+    font-size:18px;
+    cursor:pointer;
+    border:none;
+    border-radius:8px;
+    background:orange;
+}
